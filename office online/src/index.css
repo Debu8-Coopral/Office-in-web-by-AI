@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+body {
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: #f1f5f9;
+  overflow: hidden;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+/* Word document styles */
+.doc-editor {
+  font-family: "Calibri", "Arial", sans-serif;
+  font-size: 14.67px;
+  line-height: 1.5;
+  color: #111827;
+  outline: none;
+  word-wrap: break-word;
+}
+.doc-editor h1 { font-size: 32px; font-weight: 700; margin: 0.6em 0 0.3em; line-height: 1.25; }
+.doc-editor h2 { font-size: 26px; font-weight: 700; margin: 0.6em 0 0.3em; line-height: 1.25; }
+.doc-editor h3 { font-size: 21px; font-weight: 700; margin: 0.6em 0 0.3em; line-height: 1.25; }
+.doc-editor h4 { font-size: 18px; font-weight: 700; margin: 0.5em 0 0.3em; }
+.doc-editor p { margin: 0 0 0.6em; min-height: 1.2em; }
+.doc-editor ul { list-style: disc; padding-left: 2rem; margin: 0 0 0.6em; }
+.doc-editor ol { list-style: decimal; padding-left: 2rem; margin: 0 0 0.6em; }
+.doc-editor blockquote { border-left: 4px solid #cbd5e1; margin: 0.6em 0; padding: 0.2em 1em; color: #475569; }
+.doc-editor a { color: #2563eb; text-decoration: underline; }
+.doc-editor table { border-collapse: collapse; width: 100%; margin: 0.6em 0; }
+.doc-editor td, .doc-editor th { border: 1px solid #94a3b8; padding: 6px 8px; min-width: 40px; vertical-align: top; }
+.doc-editor th { background: #f1f5f9; }
+.doc-editor img { max-width: 100%; height: auto; }
+.doc-editor hr { border: 0; border-top: 1px solid #94a3b8; margin: 1em 0; }
+.doc-editor pre, .doc-editor code { font-family: Consolas, monospace; background: #f1f5f9; }
+
+.sheet-grid td, .sheet-grid th { border-right: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0; }
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.fade-in { animation: fadeIn 0.25s ease-out; }
